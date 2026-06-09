@@ -21,7 +21,7 @@ chrome.storage.local.get(['preferredLanguage', 'extensionActive', 'selectedNovel
 
     console.log(`Running a universal scanner for novels: ${novelSlug} [Locale: ${userLocale}]`);
 
-    const apiUrl = `http://127.0.0.1:8000/api/novel-keywords?novel_slug=${novelSlug}&locale=${userLocale}`;
+    const apiUrl = `https://nev.smkpelitapesawaran.sch.id/api/novel-keywords?novel_slug=${novelSlug}&locale=${userLocale}`;
 
     fetch(apiUrl, { cache: "no-store" })
         .then(response => response.ok ? response.json() : null)

@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const novelSelect = document.getElementById('novel-select');
     const statusMsg = document.getElementById('status-msg');
 
-    fetch('http://127.0.0.1:8000/api/novels-list') 
+    fetch('https://nev.smkpelitapesawaran.sch.id/api/novels-list') 
         .then(res => res.json())
         .then(response => {
             if (response.status === 'success') {
