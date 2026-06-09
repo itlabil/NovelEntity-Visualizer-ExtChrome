@@ -1,0 +1,104 @@
+/* Container utama pop-up melayang */
+.novel-entity-popup {
+    position: absolute;
+    z-index: 100000;
+    background: #1e1e2e;
+    color: #cdd6f4;
+    border: 1px solid #cba6f7;
+    border-radius: 12px; /* Sudut sedikit lebih melengkung agar modern */
+    width: 280px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.6);
+    overflow: hidden; /* Memastikan pojok gambar ikut melengkung sesuai container */
+}
+
+/* GAYA BARU: Gambar melintang penuh di bagian atas kartu */
+.novel-entity-image-large {
+    width: 100%;
+    height: 180px; /* Ukuran gambar dibuat besar dan tinggi */
+    object-fit: cover; /* Menjaga proporsi gambar agar tidak gepeng */
+    border-bottom: 1px solid #45475a;
+    background: #313244;
+    display: block;
+}
+
+/* Wrapper pembungkus konten teks di bawah gambar */
+.novel-entity-body {
+    padding: 12px;
+}
+
+/* Tata letak judul nama dan badge tipe */
+.novel-entity-meta-block {
+    display: flex;
+    flex-direction: column; /* Menyusun nama dan badge secara vertikal ke bawah */
+    gap: 6px; /* Jarak antara nama dan baris badge */
+    margin-bottom: 10px; /* Jarak ke teks deskripsi di bawahnya */
+}
+
+/* Nama Utama Karakter */
+/* Edit sedikit bagian title agar font-nya terlihat mantap */
+.novel-entity-title {
+    font-weight: bold;
+    font-size: 18px; /* Sedikit diperbesar agar menjadi vokal utama kartu */
+    color: #f5c2e7;
+    margin: 0;
+    line-height: 1.2;
+}
+
+/* Modifikasi wrapper badge agar berjejer rapi dari kiri ke kanan */
+.novel-badges-wrapper {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+/* Badge Tipe (Character / Item / Place) */
+.novel-entity-badge {
+    font-size: 9px;
+    text-transform: uppercase;
+    background: #f38ba8;
+    color: #11111b;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: bold;
+    white-space: nowrap; /* Mencegah badge terpotong ke bawah */
+}
+
+/* Deskripsi Singkat */
+.novel-entity-desc {
+    color: #a6adc8;
+    margin-bottom: 10px;
+    font-style: italic;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+/* Daftar nama alias di bagian paling bawah */
+.novel-entity-aliases {
+    font-size: 11px;
+    color: #89b4fa;
+    border-top: 1px solid #313244;
+    padding-top: 8px;
+}
+
+/* Gaya dasar untuk badge gender */
+.gender-badge {
+    font-size: 9px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+/* Warna khusus jika karakternya Laki-laki */
+.gender-badge.male {
+    background-color: #89b4fa; /* Biru pastel */
+    color: #11111b;
+}
+
+/* Warna khusus jika karakternya Perempuan */
+.gender-badge.female {
+    background-color: #f5c2e7; /* Pink pastel */
+    color: #11111b;
+}

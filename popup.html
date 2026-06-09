@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>
+        body {
+            width: 220px;
+            padding: 12px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #1e1e2e;
+            color: #cdd6f4;
+            margin: 0;
+        }
+        h3 {
+            font-size: 14px;
+            margin-top: 0;
+            color: #f5c2e7;
+            border-bottom: 1px solid #45475a;
+            padding-bottom: 6px;
+            margin-bottom: 12px;
+        }
+        .form-group {
+            margin-bottom: 10px;
+        }
+        label {
+            font-size: 12px;
+            display: block;
+            margin-bottom: 6px;
+            color: #a6adc8;
+        }
+        select {
+            width: 100%;
+            padding: 6px;
+            background-color: #313244;
+            color: #cdd6f4;
+            border: 1px solid #cba6f7;
+            border-radius: 4px;
+            cursor: pointer;
+            outline: none;
+        }
+        .switch-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #313244;
+            padding: 8px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+        }
+        .switch-label {
+            font-size: 12px;
+            font-weight: bold;
+            color: #cdd6f4;
+        }
+        #status-msg {
+            margin-top: 10px;
+            font-size: 11px;
+            color: #a6e3a1;
+            text-align: center;
+            font-weight: bold;
+            display: none;
+        }
+        /* Style baru untuk footer credit author */
+        .popup-footer {
+            margin-top: 15px;
+            padding-top: 8px;
+            border-top: 1px solid #313244;
+            text-align: center;
+            font-size: 10px;
+            color: #6c7086;
+        }
+        .popup-footer strong {
+            color: #89b4fa;
+        }
+    </style>
+</head>
+<body>
+    <div style="display: flex; align-items: center; gap: 8px; border-bottom: 1px solid #45475a; padding-bottom: 6px; margin-bottom: 12px;">
+        <img src="icon-48.png" alt="Logo" style="width: 20px; height: 20px;">
+        <h3 style="margin: 0; border: none; padding: 0;">Novel Entity Visualizer</h3>
+    </div>
+    
+    <div class="switch-container">
+        <span class="switch-label">Status Scanner:</span>
+        <input type="checkbox" id="extension-toggle" checked>
+    </div>
+
+    <div class="form-group">
+        <label for="novel-select">List Novel:</label>
+        <select id="novel-select">
+            <option value="">-- Loading Novels... --</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="lang-select">Language:</label>
+        <select id="lang-select">
+            <option value="en">English (EN)</option>
+            <option value="id">Indonesia (ID)</option>
+        </select>
+    </div>
+
+    <div id="status-msg">✓ Successfully saved! Please refresh your page.</div>
+
+    <div class="popup-footer">
+        Developed with ❤️ by <strong>ironist08</strong>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
